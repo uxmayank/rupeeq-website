@@ -1,0 +1,36 @@
+/* Pending tokens — tier 3 tokens the shared components need that DS - Foundations doesn't define yet.
+   Hand-written (tokens/build.mjs leaves this file alone). Alias tier 2 only, never raw values or tier 1.
+   When one lands in Figma's "3 - Components" collection, delete it here and use the generated one. */
+:root {
+  /* Focus halo around focused fields (Figma: 3px ring at 24% / 16% of the border colour) */
+  --focus-ring: color-mix(in srgb, var(--color-border-brand) 24%, transparent);
+  --focus-ring-negative: color-mix(in srgb, var(--color-border-error) 16%, transparent);
+
+  /* Card */
+  --component-card-background: var(--color-surface-primary);
+  --component-card-border: var(--color-border-default);
+
+  /* Accordion */
+  --component-accordion-background: var(--color-surface-primary);
+  --component-accordion-divider: var(--color-border-subtle);
+  --component-accordion-title-text: var(--color-text-primary);
+  --component-accordion-summary-text: var(--color-text-brand);
+
+  /* Pagination */
+  --component-pagination-label-text: var(--color-text-secondary);
+  --component-pagination-page-size-text: var(--color-text-primary);
+  --component-pagination-range-text: var(--color-text-secondary);
+
+  /* Range slider */
+  --component-range-slider-track: var(--color-surface-disabled);
+  --component-range-slider-range: var(--color-surface-brand);
+  --component-range-slider-handle-background: var(--color-surface-primary);
+  --component-range-slider-handle-border: var(--color-border-brand);
+
+  /* Date picker range (DS date picker has no range state yet) */
+  --component-date-picker-day-background-range: var(--color-surface-brand-subtle);
+
+  /* Website layout */
+  --site-max-width: 1200px;
+  --color-surface-page: var(--color-surface-secondary);
+}

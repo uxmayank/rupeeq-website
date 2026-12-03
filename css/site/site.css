@@ -1,0 +1,27 @@
+/* Website layout. Uses tier 2 / tier 3 tokens only — never tier 1 or raw colours. */
+.site-container { max-width: var(--site-max-width); margin: 0 auto; padding: 0 var(--space-24); }
+
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--color-surface-primary); border-bottom: 1px solid var(--color-border-default); }
+.site-header__inner { display: flex; align-items: center; gap: var(--space-24); height: 72px; }
+.site-logo { display: flex; }
+.site-nav { display: flex; gap: var(--space-24); margin-left: auto; }
+.site-nav a { text-decoration: none; color: var(--color-text-secondary); }
+.site-nav a:hover { color: var(--color-text-brand); }
+
+.site-hero { padding: var(--space-64) 0; background: var(--color-surface-brand-subtle); }
+.site-hero h1 { margin: var(--space-16) 0 var(--space-12); }
+.site-hero p { max-width: 640px; margin: 0; }
+.site-hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-12); margin-top: var(--space-24); }
+
+.site-section { padding: var(--space-48) 0; }
+.site-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-24); }
+.site-card { padding: var(--space-24); }
+.site-card h2 { margin: 0 0 var(--space-8); }
+.site-card p { margin: 0; }
+
+.site-footer { padding: var(--space-24) 0; border-top: 1px solid var(--color-border-default); }
+
+@media (max-width: 640px) {
+  .site-nav { display: none; }
+  .site-header__inner .btn { margin-left: auto; }
+}

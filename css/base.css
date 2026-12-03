@@ -1,0 +1,30 @@
+/* Reset and page defaults. Colours, type and sizes come from the design tokens in css/tokens/. */
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-surface-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-primary);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--focus-ring-border); outline-offset: 2px; }
+#app { min-height: 100%; }
+.tabular { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Text styles (.h20, .b14, .l12, .a14, .o12 …) live in css/text-styles.css, generated from the DS text styles. */
+
+/* Text colours */
+.text-secondary { color: var(--color-text-secondary); }
+.text-tertiary { color: var(--color-text-tertiary); }
+.text-brand { color: var(--color-text-brand); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation-duration: 0s !important; }
+}

@@ -1,0 +1,13 @@
+.pagination { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 16px; flex-wrap: wrap; }
+.pagination__size { display: flex; align-items: center; gap: 8px; color: var(--component-pagination-label-text); }
+.pagination__select {
+  display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px;
+  border: 0; border-radius: var(--radius-8); background: none; cursor: pointer;
+  color: var(--component-pagination-page-size-text);
+}
+.pagination__select:hover, .pagination__select[aria-expanded="true"] { background: var(--icon-button-tertiary-background-hover); }
+.pagination__pager { display: flex; align-items: center; gap: 16px; }
+.pagination__range { color: var(--component-pagination-range-text); font-variant-numeric: tabular-nums; }
+.pagination__nav { display: flex; align-items: center; gap: 4px; }
+.pagination__nav .icon-btn:disabled { opacity: .4; cursor: not-allowed; background: none; }
+.pagination__menu { min-width: 96px; }
